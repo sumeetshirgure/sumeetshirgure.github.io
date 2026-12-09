@@ -1,0 +1,47 @@
+---
+layout: post
+title: "Washington DC"
+date: 2026-11-22
+categories: jekyll update
+---
+
+This is a photopost of my trip to Washington D.C.
+
+<p align="center"> <img src="/assets/photos/dc2026/capitol.jpg" /> </p>
+<center> The Capitol Building. </center>
+
+<p align="center"> <img src="/assets/photos/dc2026/dome.jpg" /> </p>
+<center> The dome from inside the Capitol Building. </center>
+
+<p align="center"> <img src="/assets/photos/dc2026/doi.jpg" /> </p>
+<center> Nick Cage stole the original so I had to make do with this. </center>
+
+
+<p align="center"> <img src="/assets/photos/dc2026/library.jpg" /> </p>
+<center> Library of Congress. </center>
+
+
+<p align="center"> <img src="/assets/photos/dc2026/monument.jpg" /> </p>
+<center> The Washington Monument. </center>
+
+<p align="center"> <img src="/assets/photos/dc2026/perch1.jpg" /> </p>
+<p align="center"> <img src="/assets/photos/dc2026/perch2.jpg" /> </p>
+<p align="center"> <img src="/assets/photos/dc2026/perch3.jpg" /> </p>
+<p align="center"> <img src="/assets/photos/dc2026/perch4.jpg" /> </p>
+<center> The four views from its viewing room. </center>
+
+<p align="center"> <img src="/assets/photos/dc2026/freedom_units.jpg" /> </p>
+<center> Standardized International units. </center>
+
+<p align="center"> <img src="/assets/photos/dc2026/lincoln.jpg" /> </p>
+<center> Lincoln Memorial Statue. </center>
+
+
+<p align="center"> <img src="/assets/photos/dc2026/harbor.jpg" /> </p>
+<center> DC Harbor Fireworks show! </center>
+
+<p align="center"> <img src="/assets/photos/dc2026/birbs.jpg" /> </p>
+<center> Birbs cooling off in a fountain. </center>
+
+<p align="center"> <img src="/assets/photos/dc2026/bluejay.jpg" /> </p>
+<center> I saw a blue jay! </center>
