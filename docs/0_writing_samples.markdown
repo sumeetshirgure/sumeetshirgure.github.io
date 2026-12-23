@@ -26,7 +26,8 @@ Although these days I mostly ask Claude to generate LaTeX.
 
 
 - SpecMatching: Towards Real-Time Decoding of TeraQuop Regime Surface Codes\\
-    [[paper](/assets/pdfs/papers/specmatching.pdf) Submitted to arxiv. On moderation hold.\]
+    [alphaXiv [DOI](https://doi.org/10.83249/nv2c-4234)]
+    [arXiv [preprint](/assets/pdfs/papers/specmatching.pdf) on moderation hold for >1month\]
     [[code](https://github.com/sumeetshirgure/SpecMatching)]
 
 
